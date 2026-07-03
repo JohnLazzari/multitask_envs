@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multitask-envs"
+version = "0.1.0"
+description = "MotorNet environments for training embodied multitasking networks"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "motornet",
+    "numpy",
+    "torch",
+]
+
+[tool.setuptools.packages.find]
+include = ["multitask_envs*"]
