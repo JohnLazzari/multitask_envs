@@ -1,10 +1,8 @@
-import torch as th
 import numpy as np
-from typing import Any
-from .env_base import MotornetEnv
+from .env_base import MultitaskEnv
 
 
-class Reach(MotornetEnv):
+class Reach(MultitaskEnv):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
 
