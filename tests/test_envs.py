@@ -1,7 +1,7 @@
 import pytest
 import torch as th
 
-from ..multitask_envs import (
+from multitask_envs import (
     CClkCurvedReach,
     CClkCycle,
     ClkCurvedReach,
