@@ -1,7 +1,7 @@
 import pytest
 import torch as th
 
-from multitask_envs import (
+from ..multitask_envs import (
     CClkCurvedReach,
     CClkCycle,
     ClkCurvedReach,
@@ -73,7 +73,9 @@ def test_generate_supervised_trial_for_each_env(env_cls, rule_index):
     movement_start = epoch_bounds["movement"][0]
     hold_start = epoch_bounds["hold"][0]
     assert th.allclose(targets[:, :movement_start, :], targets[:, :1, :])
-    assert th.allclose(targets[:, hold_start:, :], targets[:, hold_start : hold_start + 1, :])
+    assert th.allclose(
+        targets[:, hold_start:, :], targets[:, hold_start : hold_start + 1, :]
+    )
 
 
 @pytest.mark.parametrize(("env_cls", "_rule_index"), ENV_CASES)
